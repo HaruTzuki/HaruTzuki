@@ -1,4 +1,4 @@
-# Hi, I'm Vlachopoulos Dimitris 👋
+# Hi, I'm Vlachopoulos Dimitrios 👋
 
 I'm a Senior Software Engineer focused on designing scalable systems, improving engineering quality and helping teams deliver reliable software.
 
